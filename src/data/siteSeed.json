@@ -1,0 +1,784 @@
+{
+  "homePrograms": [
+    {
+      "title": "Nursing Fundamentals",
+      "duration": "6 Months",
+      "level": "Beginner",
+      "icon": "FaStethoscope",
+      "features": [
+        "Basic Patient Care",
+        "Vital Signs",
+        "Medical Terminology"
+      ]
+    },
+    {
+      "title": "Critical Care Nursing",
+      "duration": "8 Months",
+      "level": "Intermediate",
+      "icon": "FaHeartbeat",
+      "features": [
+        "Emergency Response",
+        "ICU Protocols",
+        "Life Support Systems"
+      ]
+    },
+    {
+      "title": "Advanced Practice Nursing",
+      "duration": "12 Months",
+      "level": "Advanced",
+      "icon": "FaUserNurse",
+      "features": [
+        "Clinical Diagnosis",
+        "Treatment Planning",
+        "Case Management"
+      ]
+    },
+    {
+      "title": "Pediatric Nursing",
+      "duration": "7 Months",
+      "level": "Specialized",
+      "icon": "FaHandsHelping",
+      "features": [
+        "Child Development",
+        "Pediatric Meds",
+        "Family-Centered Care"
+      ]
+    }
+  ],
+  "homeTestimonials": [
+    {
+      "name": "Dr. Sarah Johnson, RN, PhD",
+      "role": "Chief Nursing Officer",
+      "content": "The clinical simulations and evidence-based approach gave our nurses confidence in real-world scenarios. Highly recommended for professional development.",
+      "rating": 5,
+      "hospital": "St. Mary's Medical Center"
+    },
+    {
+      "name": "Michael Chen, BSN, RN",
+      "role": "Recent Graduate",
+      "content": "The flexible schedule allowed me to work while studying. The NCLEX prep materials were invaluable for passing my exam on the first try.",
+      "rating": 5,
+      "hospital": "Memorial Hospital"
+    },
+    {
+      "name": "Maria Rodriguez, MSN, FNP",
+      "role": "Family Nurse Practitioner",
+      "content": "Advanced practice courses provided the depth I needed for my FNP certification. The mentorship program was exceptional.",
+      "rating": 5,
+      "hospital": "Community Health Clinic"
+    }
+  ],
+  "stats": [
+    {
+      "value": "25+",
+      "label": "Years of Excellence",
+      "icon": "FaChartLine",
+      "color": "bg-blue-500"
+    },
+    {
+      "value": "5,000+",
+      "label": "Nurses Graduated",
+      "icon": "FaGraduationCap",
+      "color": "bg-purple-500"
+    },
+    {
+      "value": "94%",
+      "label": "NCLEX Pass Rate",
+      "icon": "FaShieldAlt",
+      "color": "bg-green-500"
+    },
+    {
+      "value": "96%",
+      "label": "Employment Rate",
+      "icon": "FaUsers",
+      "color": "bg-amber-500"
+    },
+    {
+      "value": "50+",
+      "label": "Clinical Partners",
+      "icon": "FaHandsHelping",
+      "color": "bg-red-500"
+    },
+    {
+      "value": "N2.5M+",
+      "label": "Research Funding",
+      "icon": "FaFlask",
+      "color": "bg-indigo-500"
+    }
+  ],
+  "leadership": [
+    {
+      "name": "Prof. Mildred John",
+      "title": "Fmr. Dean, Faculty of Allied Health Science, Uni. of Calabar",
+      "expertise": "Nursing Education & Leadership",
+      "education": "RN, PhD",
+      "experience": "35 years",
+      "quote": "We don't just teach nursing; we cultivate healers, leaders, and innovators.",
+      "imageColor": "bg-blue-100"
+    },
+    {
+      "name": "Dr. Augustina Chikaodili Isabu",
+      "title": "Department of Community Health Nursing",
+      "expertise": "Community Health Nursing",
+      "education": "PhD Community Health Science, PhD Public Health Education",
+      "experience": "30+ years",
+      "quote": "Hands-on experience transforms theoretical knowledge into clinical excellence.",
+      "imageColor": "bg-purple-100"
+    },
+    {
+      "name": "Dr. Akon Emmanunel Ndiok",
+      "title": "Lecturer, Department of Nursing Science",
+      "expertise": "Medical Surgical Nursing/Cancer and Terminal Diseases Palliative Care",
+      "education": "RN, PhD",
+      "experience": "20+ years",
+      "quote": "Research is the bridge between current practice and future possibilities.",
+      "imageColor": "bg-green-100"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Jessica Martinez",
+      "role": "BSN Graduate, Class of 2023",
+      "current": "ICU Nurse, City General Hospital",
+      "quote": "The simulation labs and clinical rotations prepared me perfectly for real-world nursing challenges.",
+      "rating": 5
+    },
+    {
+      "name": "David Wilson",
+      "role": "MSN Student",
+      "current": "Nurse Practitioner Track",
+      "quote": "The faculty mentorship and research opportunities have been life-changing for my career.",
+      "rating": 5
+    },
+    {
+      "name": "Maria Garcia",
+      "role": "Alumni, Class of 2018",
+      "current": "Nurse Manager, Children's Hospital",
+      "quote": "The leadership skills I gained continue to guide my nursing practice every day.",
+      "rating": 5
+    }
+  ],
+  "programs": [
+    {
+      "id": "bsn",
+      "title": "Bachelor of Science in Nursing (BSN)",
+      "duration": "4 years",
+      "credits": "120 credits",
+      "description": "Comprehensive program preparing students for RN licensure with strong clinical foundation",
+      "icon": "FaGraduationCap",
+      "color": "from-blue-500 to-blue-600",
+      "stats": {
+        "acceptance": "85%",
+        "graduation": "92%",
+        "nclex": "94%",
+        "employment": "96%"
+      },
+      "curriculum": [
+        "Fundamentals of Nursing Practice",
+        "Anatomy & Physiology",
+        "Pharmacology",
+        "Pathophysiology",
+        "Medical-Surgical Nursing",
+        "Pediatric Nursing",
+        "Obstetric Nursing",
+        "Psychiatric Nursing",
+        "Community Health Nursing",
+        "Nursing Leadership"
+      ],
+      "admissions": {
+        "requirements": [
+          "High School Diploma",
+          "Minimum 3.0 GPA",
+          "Prerequisite Courses",
+          "TEAS Exam"
+        ],
+        "deadline": "April 15, 2024"
+      }
+    },
+    {
+      "id": "adn",
+      "title": "Associate Degree in Nursing (ADN)",
+      "duration": "2 years",
+      "credits": "72 credits",
+      "description": "Fast-track program for entry-level nursing positions leading to RN licensure",
+      "icon": "FaUserNurse",
+      "color": "from-purple-500 to-purple-600",
+      "stats": {
+        "acceptance": "78%",
+        "graduation": "88%",
+        "nclex": "91%",
+        "employment": "94%"
+      },
+      "curriculum": [
+        "Nursing Fundamentals",
+        "Adult Health Nursing",
+        "Maternal-Child Nursing",
+        "Mental Health Nursing",
+        "Pharmacology Basics",
+        "Clinical Rotations"
+      ]
+    },
+    {
+      "id": "msn",
+      "title": "Master of Science in Nursing (MSN)",
+      "duration": "2-3 years",
+      "credits": "36-48 credits",
+      "description": "Advanced practice nursing with specialization tracks",
+      "icon": "FaUserMd",
+      "color": "from-emerald-500 to-emerald-600",
+      "stats": {
+        "acceptance": "65%",
+        "graduation": "90%",
+        "certification": "95%",
+        "employment": "98%"
+      },
+      "tracks": [
+        "Family Nurse Practitioner",
+        "Nurse Anesthetist",
+        "Nurse Educator",
+        "Nurse Administrator",
+        "Clinical Nurse Specialist"
+      ]
+    },
+    {
+      "id": "dnp",
+      "title": "Doctor of Nursing Practice (DNP)",
+      "duration": "3-4 years",
+      "credits": "60+ credits",
+      "description": "Highest level of nursing practice education",
+      "icon": "FaChartLine",
+      "color": "from-rose-500 to-rose-600",
+      "stats": {
+        "acceptance": "60%",
+        "graduation": "88%",
+        "publication": "85%",
+        "leadership": "90%"
+      },
+      "focus": [
+        "Evidence-Based Practice",
+        "Healthcare Leadership",
+        "Health Policy",
+        "Clinical Scholarship",
+        "Quality Improvement"
+      ]
+    }
+  ],
+  "specializations": [
+    {
+      "id": "pediatric",
+      "title": "Pediatric Nursing",
+      "icon": "FaBaby",
+      "description": "Care for infants, children, and adolescents",
+      "color": "bg-pink-500",
+      "courses": 8,
+      "clinical": "Children's Hospital"
+    },
+    {
+      "id": "critical",
+      "title": "Critical Care Nursing",
+      "icon": "FaHeartbeat",
+      "description": "Intensive care unit specialization",
+      "color": "bg-red-500",
+      "courses": 10,
+      "clinical": "ICU/ER"
+    },
+    {
+      "id": "psychiatric",
+      "title": "Psychiatric Nursing",
+      "icon": "FaBrain",
+      "description": "Mental health and behavioral care",
+      "color": "bg-indigo-500",
+      "courses": 7,
+      "clinical": "Mental Health Center"
+    },
+    {
+      "id": "oncology",
+      "title": "Oncology Nursing",
+      "icon": "FaProcedures",
+      "description": "Cancer patient care and treatment",
+      "color": "bg-purple-500",
+      "courses": 9,
+      "clinical": "Cancer Center"
+    },
+    {
+      "id": "geriatric",
+      "title": "Geriatric Nursing",
+      "icon": "FaHandsHelping",
+      "description": "Elderly patient care and management",
+      "color": "bg-amber-500",
+      "courses": 6,
+      "clinical": "Senior Care Facility"
+    },
+    {
+      "id": "community",
+      "title": "Community Health",
+      "icon": "FaClinicMedical",
+      "description": "Public health and prevention",
+      "color": "bg-green-500",
+      "courses": 8,
+      "clinical": "Community Clinics"
+    }
+  ],
+  "faculty": [
+    {
+      "id": 1,
+      "name": "Dr. Sarah Johnson",
+      "title": "Department Chair",
+      "specialty": "Nursing Education",
+      "education": "PhD in Nursing Education, Johns Hopkins University",
+      "experience": "25 years",
+      "research": "Clinical Simulation Effectiveness",
+      "imageColor": "bg-blue-100",
+      "publications": 45
+    },
+    {
+      "id": 2,
+      "name": "Prof. Michael Chen",
+      "title": "Director of Clinical Education",
+      "specialty": "Critical Care Nursing",
+      "education": "DNP, University of Pennsylvania",
+      "experience": "18 years",
+      "research": "ICU Patient Outcomes",
+      "imageColor": "bg-purple-100",
+      "publications": 32
+    },
+    {
+      "id": 3,
+      "name": "Dr. Maria Rodriguez",
+      "title": "Pediatric Nursing Lead",
+      "specialty": "Pediatric Oncology",
+      "education": "PhD in Nursing, University of California",
+      "experience": "22 years",
+      "research": "Childhood Cancer Survivorship",
+      "imageColor": "bg-pink-100",
+      "publications": 38
+    },
+    {
+      "id": 4,
+      "name": "Prof. James Wilson",
+      "title": "Simulation Lab Director",
+      "specialty": "Clinical Simulation",
+      "education": "EdD in Health Education, Columbia University",
+      "experience": "15 years",
+      "research": "VR in Nursing Education",
+      "imageColor": "bg-emerald-100",
+      "publications": 28
+    }
+  ],
+  "partners": [
+    {
+      "name": "City General Hospital",
+      "type": "Level I Trauma Center",
+      "beds": 750
+    },
+    {
+      "name": "Children's Medical Center",
+      "type": "Pediatric Specialty",
+      "beds": 300
+    },
+    {
+      "name": "University Medical Center",
+      "type": "Teaching Hospital",
+      "beds": 600
+    },
+    {
+      "name": "Mental Health Institute",
+      "type": "Psychiatric Care",
+      "beds": 200
+    },
+    {
+      "name": "Community Health Network",
+      "type": "Primary Care",
+      "clinics": 12
+    },
+    {
+      "name": "Veterans Affairs Hospital",
+      "type": "Government Facility",
+      "beds": 450
+    }
+  ],
+  "admissionRequirements": {
+    "bsn": {
+      "academic": [
+        {
+          "requirement": "High School Diploma/GED",
+          "status": "required",
+          "icon": "FaGraduationCap"
+        },
+        {
+          "requirement": "Minimum 3.0 GPA",
+          "status": "required",
+          "icon": "FaChartLine"
+        },
+        {
+          "requirement": "SAT Score: 1150+ or ACT: 24+",
+          "status": "recommended",
+          "icon": "FaBook"
+        },
+        {
+          "requirement": "Biology & Chemistry Courses",
+          "status": "required",
+          "icon": "FaStethoscope"
+        },
+        {
+          "requirement": "Algebra & Statistics",
+          "status": "required",
+          "icon": "FaCalculator"
+        }
+      ],
+      "documentation": [
+        {
+          "requirement": "Completed Application",
+          "status": "required",
+          "icon": "FaFileAlt"
+        },
+        {
+          "requirement": "Official Transcripts",
+          "status": "required",
+          "icon": "FaBookOpen"
+        },
+        {
+          "requirement": "Personal Statement",
+          "status": "required",
+          "icon": "FaUserGraduate"
+        },
+        {
+          "requirement": "2 Letters of Recommendation",
+          "status": "required",
+          "icon": "FaUsers"
+        },
+        {
+          "requirement": "TEAS Exam Scores",
+          "status": "required",
+          "icon": "FaClipboardCheck"
+        },
+        {
+          "requirement": "Immunization Records",
+          "status": "required",
+          "icon": "FaHeartbeat"
+        },
+        {
+          "requirement": "CPR Certification",
+          "status": "required",
+          "icon": "FaShieldAlt"
+        },
+        {
+          "requirement": "Background Check",
+          "status": "required",
+          "icon": "FaShieldAlt"
+        }
+      ],
+      "deadlines": [
+        {
+          "term": "Fall 2024",
+          "date": "April 15, 2024",
+          "status": "upcoming"
+        },
+        {
+          "term": "Spring 2025",
+          "date": "October 15, 2024",
+          "status": "open"
+        },
+        {
+          "term": "Summer 2025",
+          "date": "February 15, 2025",
+          "status": "future"
+        }
+      ]
+    },
+    "transfer": {
+      "requirements": [
+        "Minimum 2.8 college GPA",
+        "Completed prerequisite courses",
+        "Good standing at previous institution",
+        "Transfer credit evaluation"
+      ],
+      "deadlines": [
+        {
+          "term": "Fall 2024",
+          "date": "June 1, 2024"
+        },
+        {
+          "term": "Spring 2025",
+          "date": "November 1, 2024"
+        }
+      ]
+    },
+    "international": {
+      "requirements": [
+        "TOEFL: 80+ or IELTS: 6.5+",
+        "Credential evaluation",
+        "Financial documentation",
+        "Student visa"
+      ]
+    }
+  },
+  "tuition": {
+    "bsn": {
+      "perCredit": 1200,
+      "fullTime": 18000,
+      "partTime": 9000,
+      "fees": [
+        {
+          "name": "Technology Fee",
+          "amount": 500,
+          "per": "semester"
+        },
+        {
+          "name": "Lab Fees",
+          "amount": 750,
+          "per": "semester"
+        },
+        {
+          "name": "Clinical Fees",
+          "amount": 1000,
+          "per": "year"
+        },
+        {
+          "name": "Student Services",
+          "amount": 350,
+          "per": "semester"
+        },
+        {
+          "name": "Health Insurance",
+          "amount": 1200,
+          "per": "year"
+        }
+      ],
+      "paymentOptions": [
+        {
+          "name": "Full Payment",
+          "discount": "2% discount"
+        },
+        {
+          "name": "Payment Plan",
+          "installments": "4 installments"
+        },
+        {
+          "name": "Financial Aid",
+          "type": "Federal/State"
+        },
+        {
+          "name": "Loans",
+          "type": "Federal/Private"
+        }
+      ]
+    },
+    "comparison": [
+      {
+        "school": "State University",
+        "tuition": 25000,
+        "nclex": "89%",
+        "employment": "91%"
+      },
+      {
+        "school": "Private College",
+        "tuition": 45000,
+        "nclex": "92%",
+        "employment": "94%"
+      },
+      {
+        "school": "Community College",
+        "tuition": 15000,
+        "nclex": "86%",
+        "employment": "88%"
+      },
+      {
+        "school": "Our Program",
+        "tuition": 18000,
+        "nclex": "94%",
+        "employment": "96%",
+        "highlight": true
+      }
+    ]
+  },
+  "financialAid": {
+    "scholarships": [
+      {
+        "name": "Academic Excellence",
+        "amount": 5000,
+        "requirements": "3.5+ GPA",
+        "deadline": "March 1"
+      },
+      {
+        "name": "Nursing Leadership",
+        "amount": 3000,
+        "requirements": "Leadership experience",
+        "deadline": "April 15"
+      },
+      {
+        "name": "Diversity in Nursing",
+        "amount": 4000,
+        "requirements": "Underrepresented group",
+        "deadline": "February 15"
+      },
+      {
+        "name": "Community Service",
+        "amount": 2500,
+        "requirements": "100+ service hours",
+        "deadline": "May 1"
+      }
+    ],
+    "grants": [
+      {
+        "name": "Federal Pell Grant",
+        "amount": "Up to $6,895",
+        "type": "Need-based"
+      },
+      {
+        "name": "State Nursing Grant",
+        "amount": "Up to $3,000",
+        "type": "State program"
+      },
+      {
+        "name": "Institutional Grant",
+        "amount": "Varies",
+        "type": "Merit-based"
+      }
+    ],
+    "workStudy": [
+      {
+        "position": "Clinical Assistant",
+        "hours": "10-15/week",
+        "pay": "$15/hour"
+      },
+      {
+        "position": "Research Assistant",
+        "hours": "10-20/week",
+        "pay": "$18/hour"
+      },
+      {
+        "position": "Tutor",
+        "hours": "5-10/week",
+        "pay": "$20/hour"
+      },
+      {
+        "position": "Library Assistant",
+        "hours": "10-15/week",
+        "pay": "$14/hour"
+      }
+    ]
+  },
+  "accommodation": {
+    "onCampus": [
+      {
+        "name": "North Residence Hall",
+        "type": "Traditional Dorm",
+        "price": 4500,
+        "per": "semester",
+        "features": [
+          "Shared room",
+          "Community bathroom",
+          "Study lounges",
+          "Laundry facilities",
+          "24/7 security"
+        ],
+        "amenities": [
+          "FaWifi",
+          "FaUtensils",
+          "FaDumbbell",
+          "FaUsers"
+        ],
+        "availability": "Limited"
+      },
+      {
+        "name": "Health Sciences Suites",
+        "type": "Suite-style",
+        "price": 6500,
+        "per": "semester",
+        "features": [
+          "Private bedroom",
+          "Shared living room",
+          "Kitchenette",
+          "Private bathroom",
+          "Study rooms"
+        ],
+        "amenities": [
+          "FaWifi",
+          "FaUtensils",
+          "FaBed",
+          "FaUsers"
+        ],
+        "availability": "Available"
+      },
+      {
+        "name": "Graduate Apartments",
+        "type": "Apartment",
+        "price": 8500,
+        "per": "semester",
+        "features": [
+          "Private apartment",
+          "Full kitchen",
+          "Living area",
+          "Private bathroom",
+          "Parking included"
+        ],
+        "amenities": [
+          "FaWifi",
+          "FaUtensils",
+          "FaBed",
+          "FaDumbbell"
+        ],
+        "availability": "Waitlist"
+      }
+    ],
+    "offCampus": [
+      {
+        "name": "University Heights",
+        "distance": "0.5 miles",
+        "price": 1200,
+        "type": "Studio"
+      },
+      {
+        "name": "Campus Court",
+        "distance": "0.8 miles",
+        "price": 900,
+        "type": "Shared"
+      },
+      {
+        "name": "Med Student Housing",
+        "distance": "1.2 miles",
+        "price": 1100,
+        "type": "1 Bedroom"
+      },
+      {
+        "name": "Nursing Co-op",
+        "distance": "1.5 miles",
+        "price": 800,
+        "type": "Co-living"
+      }
+    ],
+    "mealPlans": [
+      {
+        "name": "Basic Plan",
+        "meals": "10/week",
+        "price": 1800,
+        "features": [
+          "Dining hall access",
+          "Take-out options"
+        ]
+      },
+      {
+        "name": "Standard Plan",
+        "meals": "14/week",
+        "price": 2200,
+        "features": [
+          "All dining halls",
+          "Guest passes",
+          "Flex dollars"
+        ]
+      },
+      {
+        "name": "Premium Plan",
+        "meals": "Unlimited",
+        "price": 2800,
+        "features": [
+          "All dining options",
+          "Guest passes",
+          "$300 flex",
+          "Late-night dining"
+        ]
+      }
+    ]
+  }
+}
