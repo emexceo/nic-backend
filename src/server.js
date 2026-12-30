@@ -25,7 +25,7 @@ app.disable("x-powered-by");
 /* --------------------------------- CORS ---------------------------------- */
 // CLIENT_ORIGIN is a comma separated allow-list. Localhost is also accepted
 // outside production so `npm run dev` just works.
-const DEV_ORIGINS = ["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:4173"];
+const DEV_ORIGINS = ["http://localhost:5173", "http://127.0.0.1:5173", "https://nicmauricecolleges.com"];
 const allowedOrigins = [...env.CLIENT_ORIGINS, ...(env.isProd ? [] : DEV_ORIGINS)];
 
 if (!env.CLIENT_ORIGINS.length) {

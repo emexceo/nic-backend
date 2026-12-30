@@ -40,7 +40,7 @@ module.exports = {
   USER_TOKEN_TTL: process.env.USER_TOKEN_TTL || "7d",
   // Comma separated list of allowed browser origins, e.g. https://app.example.com
   CLIENT_ORIGINS: list(process.env.CLIENT_ORIGIN) || "*",
-  CLIENT_URL: list(process.env.CLIENT_ORIGIN)[0] || "http://localhost:5173",
+  CLIENT_URL: list(process.env.CLIENT_ORIGIN)[0] || "*",
   API_PUBLIC_URL: realUrl(process.env.API_PUBLIC_URL),
   EMAIL_USER: process.env.EMAIL_USER,
   EMAIL_PASS: process.env.EMAIL_PASS,
