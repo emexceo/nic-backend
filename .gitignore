@@ -1,5 +1,6 @@
 # Dependencies
 node_modules/
+scripts
 
 # Logs
 logs
@@ -9,10 +10,6 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Environment variables
-.env
-.env.*
-!.env.example
 
 # Build folders
 dist/
